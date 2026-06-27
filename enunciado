@@ -1,0 +1,35 @@
+Trabajo Práctico – Sistema de Control de Estacionamiento
+
+Desarrollar un programa en Lenguaje C que permita administrar un estacionamiento de capacidad limitada.
+
+El sistema deberá permitir registrar vehículos, controlar la disponibilidad de lugares y calcular el importe a pagar según el tiempo de permanencia y el tipo de vehículo.
+
+Requisitos
+El estacionamiento contará con un máximo de 10 plazas.
+Para cada vehículo se deberá almacenar:
+Patente.
+Tipo de vehículo:
+Auto.
+Moto.
+Camioneta.
+Cantidad de horas de permanencia.
+El programa deberá mostrar un menú con las siguientes opciones:
+Ingresar vehículo.
+Mostrar vehículos registrados.
+Consultar plazas disponibles.
+Salir.
+Al ingresar un vehículo, el sistema deberá verificar que exista una plaza disponible.
+El importe a pagar deberá calcularse automáticamente según la siguiente tabla:
+Tipo de vehículo	Tarifa por hora
+     Auto	              $500
+     Moto	              $300
+     Camioneta	        $700
+El sistema deberá informar los datos de los vehículos registrados y el total a pagar por cada uno.
+El programa deberá utilizar:
+Vectores para almacenar la información.
+Funciones para organizar las tareas principales.
+Estructuras de control (if, switch, for, while).
+Validaciones básicas para el ingreso de datos.
+Objetivo
+
+Aplicar los conceptos de programación vistos en la materia, incluyendo el uso de vectores, funciones, validación de datos y resolución de problemas mediante algoritmos simples en Lenguaje C.
